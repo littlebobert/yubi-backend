@@ -1,0 +1,12 @@
+{
+  "name": "yubi-backend",
+  "private": true,
+  "type": "module",
+  "description": "Yubi's free backend: passes translations and screenshot analyses, sealed on an attested iPhone, to a model in Tinfoil's enclave, with daily limits.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "dev": "node scripts/dev-server.mjs",
+    "invite": "node scripts/mint-invite.mjs"
+  }
+}

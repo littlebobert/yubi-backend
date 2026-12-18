@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/tinfoil/.well-known/tinfoil-attestation", "destination": "/api/tinfoil/attestation" }
+  ],
+  "functions": {
+    "api/tinfoil/proxy/v1/chat/completions.js": { "maxDuration": 60 }
+  }
+}
